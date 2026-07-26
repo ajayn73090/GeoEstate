@@ -1,0 +1,94 @@
+/* ==========================
+   Hero Section
+========================== */
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  min-height: 88vh;
+
+  padding: 0 80px;
+
+  background: var(--background);
+}
+
+/* Left */
+
+.hero-left {
+  flex: 1;
+  max-width: 560px;
+}
+
+.hero-left h1 {
+  font-size: 3.5rem;
+  color: var(--primary);
+
+  margin-bottom: 20px;
+
+  line-height: 1.2;
+}
+
+.hero-left p {
+  font-size: 1.15rem;
+  color: var(--text-light);
+
+  line-height: 1.8;
+
+  margin-bottom: 35px;
+}
+
+.hero-left button {
+  padding: 15px 34px;
+
+  background: var(--primary);
+
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 1rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.hero-left button:hover {
+  background: var(--accent);
+}
+
+/* Right */
+
+.hero-right {
+  flex: 1;
+
+  display: flex;
+  justify-content: center;
+}
+
+
+  .map-card {
+  width: 100%;
+  max-width: 600px;
+}
+
+
+.map-card h2 {
+  font-size: 4rem;
+
+  margin-bottom: 15px;
+}
+
+.map-card h3 {
+  color: var(--primary);
+
+  margin-bottom: 10px;
+}
+
+.map-card p {
+  color: var(--text-light);
+}

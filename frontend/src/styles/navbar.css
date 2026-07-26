@@ -1,0 +1,78 @@
+/* ==========================
+   Navbar
+========================== */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px 60px;
+
+  background: var(--background);
+  border-bottom: 1px solid var(--border);
+}
+
+/* ==========================
+   Logo
+========================== */
+
+.logo {
+  display: flex;
+  align-items: center;
+
+  font-size: 2rem;
+  font-weight: 700;
+
+  cursor: pointer;
+  user-select: none;
+}
+
+.green {
+  color: var(--primary);
+}
+
+.globe {
+  display: inline-flex;
+  align-items: center;
+
+  font-size: 0.78em;
+  margin: 0 3px;
+}
+
+.roof {
+  color: var(--accent);
+
+  display: inline-flex;
+  align-items: center;
+
+  font-size: 0.62em;
+  margin: 0 1px;
+
+  transform: translateY(-2px);
+}
+
+/* ==========================
+   Navigation
+========================== */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+
+  list-style: none;
+}
+
+.nav-links li {
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.nav-links li:hover {
+  color: var(--accent);
+}
